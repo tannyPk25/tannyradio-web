@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/tannyPk25/tannyradio-web/releases/download/v1.8.0/TMedia-v1.8.0.apk",
-  "notes": "Design nou, iar pe TV butonul Back iese din player în lista de canale (ținut apăsat = canalul anterior)."
+  "versionCode": 10,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/tannyPk25/tannyradio-web/releases/download/v1.8.1/TMedia-v1.8.1.apk",
+  "notes": "Aplicația nu se mai închide singură când televizorul oprește sau actualizează componenta WebView — pagina repornește automat."
 }
